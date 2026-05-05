@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+:root {
+  --rose: #e8a4a4;
+  --rose-deep: #d4796e;
+  --rose-light: #f5d5d0;
+  --cream: #faf6f1;
+  --cream-dark: #f0e8df;
+  --cream-border: #e8ddd4;
+  --text-dark: #3a2e2b;
+  --text-mid: #7a6560;
+  --text-light: #b8a8a2;
+  --gold: #c9a96e;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+}

@@ -1,0 +1,13 @@
+# Backend
+beautystore/target/
+.idea/
+*.iml
+
+# Frontend
+front beautystore/node_modules/
+front beautystore/dist/
+front beautystore/.env
+
+# OS
+.DS_Store
+Thumbs.db 
